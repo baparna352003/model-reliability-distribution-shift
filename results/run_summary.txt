@@ -1,0 +1,15 @@
+MODEL RELIABILITY UNDER DATA DISTRIBUTION SHIFT
+Synthetic-data experiment | Random seed: 42
+
+Results:
+              model    condition  accuracy  average_confidence  brier_score    ece  samples
+Logistic Regression          IID    0.8033              0.7838       0.1467 0.0420     2400
+Logistic Regression   Mild shift    0.7996              0.7995       0.1464 0.0384     2400
+Logistic Regression Strong shift    0.8000              0.8182       0.1482 0.0438     2400
+      Random Forest          IID    0.9425              0.8863       0.0526 0.0562     2400
+      Random Forest   Mild shift    0.9408              0.8714       0.0563 0.0694     2400
+      Random Forest Strong shift    0.9317              0.8443       0.0646 0.0873     2400
+
+Interpretation reminder:
+These results describe this synthetic experiment only. They do not prove
+real-world reliability, safety, or performance on external datasets.
